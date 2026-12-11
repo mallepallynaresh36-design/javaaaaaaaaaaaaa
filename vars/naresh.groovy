@@ -1,3 +1,3 @@
-def call (String = 'git url' String = 'branch') {
-  git url: ${git url} , branch: ${branch}
+def call (String url, String branch) {
+  git url: "${url}", branch: "${branch}"
 }
